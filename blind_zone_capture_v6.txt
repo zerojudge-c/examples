@@ -1,0 +1,9 @@
+Existing hero=112, blocker=117, target=118
+Both actual RGB cameras frame=10382; geometry sampled separately (stationary actors).
+Archived geometric algorithm; not LiDAR-only or ROS 2.
+Target distance: 25.00 m
+Blocker distance: 12.00 m
+Angular overlap: 100.00%
+BLIND: True
+Detected blocker ID: 117
+EXPECTED BLOCKER MATCH: True

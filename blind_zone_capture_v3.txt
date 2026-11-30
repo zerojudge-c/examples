@@ -1,0 +1,9 @@
+Geometry test using archived blind_zone_lidar_v2.py functions (not ROS 2 or LiDAR-only).
+ego=119, blocker=120, target=121
+Camera and geometry are sampled separately.
+Target distance: 25.00 m
+Blocker distance: 12.00 m
+Angular overlap (test blocker): 100.00%
+BLIND: True
+Detected blocker ID: 120
+EXPECTED BLOCKER MATCH: True

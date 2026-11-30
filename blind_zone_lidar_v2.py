@@ -1,6 +1,30 @@
-import carla
-import numpy as np
-import cv2
+#! python3.10
+# -*- coding: utf-8 -*-
+"""CARLA 0.9.16 LiDAR blind-zone detection (Python 3.10).
+
+Keeps the original LiDAR, geometry, and BEV algorithms unchanged.
+Run: py -3.10 blind_zone_lidar_v2.py
+"""
+
+import sys
+
+if sys.version_info[:2] != (3, 10):
+    raise SystemExit(
+        "此程式設定使用 Python 3.10。請執行：py -3.10 blind_zone_lidar_v2.py"
+    )
+
+try:
+    import carla
+    import numpy as np
+    import cv2
+except ModuleNotFoundError as exc:
+    missing = exc.name or "未知模組"
+    print(f"Python 3.10 缺少套件：{missing}")
+    if missing == "carla":
+        print("請安裝 CARLA 0.9.16 對應的 cp310 Windows wheel。")
+    elif missing in ("numpy", "cv2"):
+        print("可執行：py -3.10 -m pip install numpy==1.26.4 opencv-python")
+    raise SystemExit(1) from exc
 
 import math
 import threading

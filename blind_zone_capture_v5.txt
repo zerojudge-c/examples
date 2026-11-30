@@ -1,0 +1,10 @@
+Archived blind_zone_lidar_v2.py geometry functions; not LiDAR-only or ROS 2.
+Rigid RGB chase camera attached to temporary test ego. Test vehicles are static.
+ego=113, blocker=114, target=115
+RGB frame 3191; geometry sampled separately.
+Target distance: 25.00 m
+Blocker distance: 12.00 m
+Angular overlap: 100.00%
+BLIND: True
+Detected blocker ID: 114
+EXPECTED BLOCKER MATCH: True

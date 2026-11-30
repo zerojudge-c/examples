@@ -1,0 +1,9 @@
+Archived blind_zone_lidar_v2.py geometry functions; not LiDAR-only or ROS 2.
+ego=123, blocker=124, target=125
+RGB frame 84520; geometry sampled separately (static test cars).
+Target distance: 25.00 m
+Blocker distance: 12.00 m
+Angular overlap: 100.00%
+BLIND: True
+Detected blocker ID: 124
+EXPECTED BLOCKER MATCH: True
